@@ -1,0 +1,31 @@
+TDS GA-6 — REPRODUCIBLE EXTRACTION INSTRUCTIONS
+Assignment: 3feb221b350866638b1c19ca
+Source: Revenue Observatory interactive chart opened from the GA-6 question page.
+Units: USD, whole-dollar integers.
+
+Procedure:
+1. Open the chart using the authenticated GA-6 "Open your chart" link.
+2. Wait for the chart and its D01 through D12 date selector buttons to load.
+3. Select D01 and transcribe the exact integer shown in the readout below the chart.
+4. Repeat for D02, D03, ... D12. Do not estimate values from the y-axis or line height.
+5. Enter the twelve transcribed integers in report.json under the matching date codes.
+6. Verify all twelve keys are present exactly once and all values are whole-dollar integers.
+7. Verify the assignment field matches the ID displayed above the chart.
+8. Publish report.json, README.md, and extract.txt together in one GitHub commit.
+
+Transcribed exact values (USD):
+D01=56194
+D02=17955
+D03=91113
+D04=13077
+D05=46930
+D06=22100
+D07=16473
+D08=46787
+D09=52774
+D10=84269
+D11=10703
+D12=56873
+
+Cross-check:
+D05=46930 matches the exact-value readout visible in the supplied chart screenshot.
